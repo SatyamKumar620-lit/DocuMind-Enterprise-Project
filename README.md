@@ -102,5 +102,4 @@ Example response:
 4. Qdrant Vector Database
 5. LangChain
 =======
-# DocuMind-Enterprise-Project
->>>>>>> 576e06599ccd093f5faa0f127f3d1fcb67617c8c
+
